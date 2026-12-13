@@ -80,8 +80,8 @@
     "puppeteer-core": "^25.8.0"
   },
   "devDependencies": {
-    "@types/node": "^25.0.10",
-    "typescript": "^5.0.0",
+    "@types/node": "^25.9.13",
+    "typescript": "^5.9.3",
     "vitest": "^4.1.12"
   }
 }

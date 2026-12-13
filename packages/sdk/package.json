@@ -105,11 +105,11 @@
     "linkedom": "^0.18.12"
   },
   "devDependencies": {
-    "@types/node": "^25.0.10",
+    "@types/node": "^25.9.13",
     "esbuild": "^0.28.2",
     "happy-dom": "^21.0.4",
-    "puppeteer-core": "^25.2.1",
-    "typescript": "^5.0.0",
+    "puppeteer-core": "^25.19.0",
+    "typescript": "^5.9.3",
     "vitest": "^4.1.12"
   }
 }

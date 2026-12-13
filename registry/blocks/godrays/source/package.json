@@ -6,7 +6,7 @@
     "build": "node build.mjs"
   },
   "devDependencies": {
-    "esbuild": "0.28.1",
-    "shaders": "4.0.0"
+    "esbuild": "0.28.2",
+    "shaders": "4.0.7"
   }
 }
